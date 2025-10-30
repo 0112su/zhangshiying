@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我是张诗颖</title>
+    <style>
+   *{
+            margin: 0px;
+            padding: 0px;
+        }
+        html, body{
+            width: 100%;
+            height: 100%;
+        }
+        body{
+            background-color: pink;
+             display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+             
+        }
+        
+        .heart{
+            width: 200px;
+            height: 200px;
+            background-color: red;
+           position: absolute;
+           rotate: 45deg;
+           animation: su 1s linear infinite alternate;
+           box-shadow: 100px 100px 100px rgb(226, 127, 127);
+        }
+        .heart::after{
+            content: "";
+            width: 200px;
+            height: 100px;
+            background-color: red;
+            position: absolute;
+            top:-99px;
+            border-radius: 100px 100px 0 0;
+             
+        }
+        .heart::before{
+            content: "";
+            width: 100px;
+            height: 200px;
+            background-color: red;
+            position: absolute;
+            left:-99px;
+            border-radius:100px 0 0 100px;
+             
+        }
+        @keyframes su{
+            0%{transform: scale(0.6);rotate: 45deg;}
+        }
+        100%{transform: scale(1);rotate:45deg;}
+        p{
+            rotate: -46deg;
+            display: flex;
+          position: absolute;
+          top:81px;
+          left: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="heart">
+<p>张诗颖天天开心</p>
+    </div>
+</body>
+</html>
